@@ -4,9 +4,9 @@
 
 > A role-based full-stack hostel mess platform combining **QR meal check-ins**, **Scikit-learn waste forecasting**, and **TextBlob sentiment analytics** on **React + FastAPI + PostgreSQL**.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-10b981?style=for-the-badge)](https://[YOUR_VERCEL_URL])
-[![API Docs](https://img.shields.io/badge/API%20Docs-Render-6366f1?style=for-the-badge)](https://[YOUR_RENDER_URL]/docs)
-[![CI Status](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge)](https://github.com/[YOUR_GITHUB_USERNAME]/MessPulse/actions)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-10b981?style=for-the-badge)](https://mess-pulse.vercel.app/)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Render-6366f1?style=for-the-badge)](https://messpulse-g2pg.onrender.com/docs)
+[![CI Status](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge)](https://github.com/krishnaaa03/MessPulse/actions)
 
 ---
 
