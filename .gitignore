@@ -1,0 +1,10 @@
+backend/venv/
+backend/.env
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.DS_Store
+backend/test_ci.db
